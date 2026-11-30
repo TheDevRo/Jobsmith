@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Jobsmith Privacy Policy
 
-**Last updated: 2026-07-14**
+**Last updated: 2026-11-29**
 
 Jobsmith is a job search assistant that runs on your iPhone. It is built to be
 local-first: there is no Jobsmith account, no Jobsmith login, and no Jobsmith
@@ -58,6 +58,9 @@ be parsed.
 
 ### The LinkedIn sign-in cookie
 
+The App Store version of Jobsmith has no LinkedIn features, so this section
+does not apply to it. It covers test builds only.
+
 If you use the optional LinkedIn sign-in, you sign in to LinkedIn inside a web
 view — the same as signing in with Safari. Your LinkedIn username and password
 are typed into LinkedIn's own page; Jobsmith never sees them and never stores
@@ -88,15 +91,16 @@ with any website you visit, means it can see your IP address).
 Depending on which sources you enable and which companies you follow, Jobsmith
 may contact:
 
-- RemoteOK
-- WeWorkRemotely
 - Arbeitnow
 - Greenhouse
 - Lever
 - Ashby
 - Workable
 - Recruitee
-- LinkedIn (public guest job search)
+- Remotive, Himalayas and Jobicy (optional remote-job boards, off until you
+  turn them on)
+- LinkedIn (public guest job search; test builds only, not in the App Store
+  version)
 - Adzuna (only if you supply your own Adzuna API key)
 - USAJobs (only if you supply your own USAJobs API key)
 - The U.S. Bureau of Labor Statistics (used for salary estimates)
@@ -147,6 +151,11 @@ AI provider you have not configured.
 
 If you want nothing to leave your device, use the on-device Apple model, or run
 your own AI server.
+
+**Scoring model downloads.** If you turn on Quick match or Local match, Jobsmith
+downloads those model files once from Jobsmith's public GitHub releases
+(github.com). As with any download, GitHub sees a request from your device. The
+request carries nothing about you, and the models then run on your device.
 
 ### 3. Applying to jobs
 
