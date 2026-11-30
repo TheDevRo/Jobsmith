@@ -68,6 +68,9 @@ exists on that provider.
 
 ### LinkedIn sign-in
 
+The App Store version of Jobsmith has no LinkedIn features. This section
+applies to test builds only.
+
 LinkedIn sign-in is **optional**. Job search on LinkedIn uses LinkedIn's public
 guest interface and works without signing in.
 
